@@ -1,0 +1,9 @@
+{
+  "name": "Water Restore ATL",
+  "description": "24/7 emergency water damage restoration app for Atlanta with one-tap emergency calling, GPS location sharing, and rapid crew dispatch.",
+  "requestFramePermissions": [
+    "ACCESS_FINE_LOCATION",
+    "ACCESS_COARSE_LOCATION"
+  ],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,51 @@
+<resources>
+    <string name="app_name">Water Restore ATL</string>
+    <string name="brand_full_name">Water Damage Restore Atlanta</string>
+    <string name="brand_tagline">24/7 Emergency Water Extraction &amp; Rapid Dispatch</string>
+    <string name="dispatch_phone_display">(678) 607-9080</string>
+    <string name="dispatch_phone_uri">tel:+16786079080</string>
+    <string name="dispatch_sms_uri">smsto:+16786079080</string>
+    <string name="dispatch_hub_address">3193 Howell Mill Rd NW, Atlanta, GA 30327</string>
+    <string name="brand_website_url">https://waterdamagerestoreatlanta.com/</string>
+
+    <string name="nav_emergency">Emergency</string>
+    <string name="nav_gps_dispatch">GPS Dispatch</string>
+    <string name="nav_safety_hub">Safety &amp; Hub</string>
+
+    <string name="cta_call_now">CALL DISPATCH NOW</string>
+    <string name="cta_call_subtitle">One-Tap Direct Line • (678) 607-9080</string>
+    <string name="cta_share_gps_sms">TEXT GPS LOCATION</string>
+    <string name="cta_share_pin">SHARE PIN</string>
+    <string name="cta_copy_gps">COPY GPS</string>
+    <string name="cta_locate_me">LOCK MY GPS</string>
+    <string name="cta_refresh_gps">REFRESH GPS</string>
+    <string name="cta_open_maps">OPEN IN MAPS</string>
+    <string name="cta_visit_website">Visit waterdamagerestoreatlanta.com</string>
+    <string name="section_our_services">Our Restoration Services</string>
+    <string name="section_services_subtitle">Tap any service to view full details on our website</string>
+    <string name="footer_official_site_label">Official Website</string>
+
+    <string name="status_24_7_active">24/7 CREWS ON STANDBY</string>
+    <string name="status_call_only_notice">Call-only rapid dispatch • No slow web forms</string>
+    <string name="gps_locked_label">GPS COORDINATES LOCKED</string>
+    <string name="gps_locating_label">ACQUIRING SATELLITE FIX…</string>
+    <string name="gps_permission_needed">ENABLE GPS FOR INSTANT CREW ROUTING</string>
+    <string name="gps_permission_rationale">Share your exact coordinates &amp; street address with our Atlanta dispatch unit so trucks route directly to your door.</string>
+    <string name="gps_denied_warning">Location permission was denied. You can still call (678) 607-9080 immediately or open Settings to enable GPS.</string>
+
+    <string name="msg_no_dialer">Unable to open phone dialer. Call (678) 607-9080 directly.</string>
+    <string name="msg_no_sms">Unable to open messaging app. Call (678) 607-9080 or copy your GPS pin.</string>
+    <string name="msg_gps_copied">Emergency GPS packet copied to clipboard</string>
+    <string name="msg_no_maps">No maps application available on this device.</string>
+    <string name="msg_no_browser">No browser available to open website.</string>
+
+    <string name="cd_hero_banner">Atlanta skyline at twilight with emergency water restoration beacon</string>
+    <string name="cd_call_icon">Emergency phone call</string>
+    <string name="cd_gps_icon">GPS location target</string>
+    <string name="cd_share_icon">Share GPS dispatch pin</string>
+    <string name="cd_sms_icon">Send SMS with GPS location</string>
+    <string name="cd_copy_icon">Copy GPS coordinates</string>
+    <string name="cd_warning_icon">Electrical hazard alert</string>
+    <string name="cd_shield_icon">Certified restoration shield</string>
+    <string name="cd_website_icon">Open official website</string>
+</resources>
